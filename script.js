@@ -70,11 +70,16 @@
 
   function heroArt() {
     return '<svg viewBox="0 0 320 240" fill="none" aria-hidden="true">' +
-      '<circle cx="160" cy="120" r="98" stroke="currentColor" stroke-opacity=".16"/>' +
-      '<circle cx="160" cy="120" r="66" stroke="currentColor" stroke-opacity=".28"/>' +
-      '<path d="M12 122h58l18-48 30 94 26-64 18 18h146" stroke="currentColor" stroke-width="6" ' +
+      '<defs><linearGradient id="pulse" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity=".2"/>' +
+      "</linearGradient></defs>" +
+      '<circle cx="160" cy="120" r="98" stroke="currentColor" stroke-opacity=".14"/>' +
+      '<circle cx="160" cy="120" r="66" stroke="currentColor" stroke-opacity=".26"/>' +
+      '<path d="M10 168c42 0 42-44 84-44s42 44 84 44 42-44 84-44 42 44 48 44" ' +
+      'stroke="currentColor" stroke-opacity=".3" stroke-width="2"/>' +
+      '<path d="M12 122h58l18-48 30 94 26-64 18 18h146" stroke="url(#pulse)" stroke-width="7" ' +
       'stroke-linecap="round" stroke-linejoin="round"/>' +
-      '<circle cx="160" cy="120" r="9" fill="currentColor"/>' +
+      '<circle cx="160" cy="120" r="10" fill="currentColor"/>' +
       "</svg>";
   }
 
