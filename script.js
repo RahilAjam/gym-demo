@@ -322,17 +322,27 @@
     });
   });
 
-  /* subtle scroll reveals */
+  /* subtle scroll reveals, gently staggered per group */
   var reveals = document.querySelectorAll(".reveal");
+  Array.prototype.forEach.call(document.querySelectorAll("body *"), function (parent) {
+    var group = Array.prototype.filter.call(parent.children, function (el) {
+      return el.classList && el.classList.contains("reveal");
+    });
+    group.forEach(function (el, i) {
+      el.style.setProperty("--reveal-delay", Math.min(i, 5) * 70 + "ms");
+    });
+  });
+
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
+          var target = entry.target;
+          observer.unobserve(target);
+          requestAnimationFrame(function () { target.classList.add("is-visible"); });
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.05, rootMargin: "0px 0px -6% 0px" });
     Array.prototype.forEach.call(reveals, function (el) { observer.observe(el); });
   } else {
     Array.prototype.forEach.call(reveals, function (el) { el.classList.add("is-visible"); });
