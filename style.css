@@ -4,19 +4,19 @@
    ========================================================= */
 
 :root {
-  /* Neutrals (warm near-black base) */
-  --bg: #0c0909;
-  --bg-soft: #110d0d;
-  --surface: #191313;
-  --surface-2: #221919;
-  --line: rgba(255, 245, 242, 0.12);
-  --line-strong: rgba(255, 245, 242, 0.24);
-  --text: #fff9f7;
-  --muted: #b3a5a2;
+  /* Neutrals (dark base) */
+  --bg: #0b0d09;
+  --bg-soft: #10130d;
+  --surface: #171b13;
+  --surface-2: #1e2418;
+  --line: rgba(233, 255, 199, 0.13);
+  --line-strong: rgba(233, 255, 199, 0.24);
+  --text: #f4f8ec;
+  --muted: #aab49c;
 
-  /* Single accent — vivid red, inspired by melon.studio */
-  --accent: #ff3b30;
-  --accent-ink: #170706;
+  /* Single accent — the original bright lime */
+  --accent: #c9ff3d;
+  --accent-ink: #111506;
 
   /* Design tokens */
   --font: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -46,8 +46,8 @@ body {
   padding-bottom: 88px; /* room for the sticky action bar on phones */
   background-color: var(--bg);
   background-image:
-    radial-gradient(70rem 40rem at 90% -10%, rgba(255, 59, 48, 0.10), transparent 60%),
-    radial-gradient(50rem 30rem at -20% 25%, rgba(255, 59, 48, 0.05), transparent 60%);
+    radial-gradient(70rem 40rem at 90% -10%, rgba(201, 255, 61, 0.10), transparent 60%),
+    radial-gradient(50rem 30rem at -20% 25%, rgba(201, 255, 61, 0.05), transparent 60%);
   color: var(--text);
   font-family: var(--font);
   font-size: 16px;
@@ -121,7 +121,7 @@ body::after {
 .btn:active { transform: translateY(0); }
 
 .btn--primary { background: var(--accent); color: var(--accent-ink); }
-.btn--primary:hover { background: #ff5a50; }
+.btn--primary:hover { background: #d8ff6b; }
 
 .btn--ghost {
   background: transparent;
@@ -185,7 +185,7 @@ body::after {
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 4px rgba(255, 59, 48, 0.14);
+  box-shadow: 0 0 0 4px rgba(201, 255, 61, 0.14);
 }
 
 /* ---------- hero ---------- */
@@ -454,12 +454,12 @@ body::after {
 }
 
 /* CSS-only avatar tones */
-.tone-a { background: linear-gradient(140deg, #ff3b30, #8f1a14); }
-.tone-b { background: linear-gradient(140deg, #ff8a75, #b53326); }
-.tone-c { background: linear-gradient(140deg, #ff5a45, #a3261b); }
-.tone-d { background: linear-gradient(140deg, #ff6b57, #7d2018); }
-.tone-e { background: linear-gradient(140deg, #ff9b86, #9c2a1d); }
-.tone-f { background: linear-gradient(140deg, #ffc0ae, #86241a); }
+.tone-a { background: linear-gradient(140deg, #c9ff3d, #6f9c1c); }
+.tone-b { background: linear-gradient(140deg, #eaff9b, #8ab93a); }
+.tone-c { background: linear-gradient(140deg, #a8e063, #4f7d1f); }
+.tone-d { background: linear-gradient(140deg, #d4ff70, #527a1f); }
+.tone-e { background: linear-gradient(140deg, #b7e94b, #7aa72a); }
+.tone-f { background: linear-gradient(140deg, #e3ffab, #6c9824); }
 
 /* ---------- gallery ---------- */
 .gallery {
@@ -491,7 +491,7 @@ body::after {
   left: 10px;
   padding: 5px 8px;
   border-radius: 2px;
-  background: rgba(12, 9, 9, 0.82);
+  background: rgba(11, 13, 9, 0.78);
   color: var(--accent);
   font-family: var(--font-mono);
   font-size: 10px;
@@ -520,7 +520,7 @@ body::after {
 .package { position: relative; padding: 26px 22px; }
 .package--featured {
   border-color: var(--accent);
-  background: linear-gradient(180deg, rgba(255, 59, 48, 0.09), var(--surface) 46%);
+  background: linear-gradient(180deg, rgba(201, 255, 61, 0.09), var(--surface) 46%);
   box-shadow: 0 0 0 1px var(--accent), var(--shadow);
 }
 .package__badge {
@@ -646,8 +646,8 @@ body::after {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background:
-    linear-gradient(rgba(255, 59, 48, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 59, 48, 0.06) 1px, transparent 1px),
+    linear-gradient(rgba(201, 255, 61, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 255, 61, 0.06) 1px, transparent 1px),
     var(--surface);
   background-size: 44px 44px;
 }
