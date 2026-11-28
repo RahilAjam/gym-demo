@@ -80,7 +80,27 @@ window.SITE_DATA = {
     whatsapp: "WhatsApp",
     footerNotePrefix: "Demo website by ",
     sampleNote: "Fictional sample gym — replace every detail with the real gym's verified information.",
-    scrollHint: "Scroll to explore"
+    scrollHint: "Scroll to explore",
+
+    navServices: "Services",
+    navCoaches: "Coaches",
+    navPlans: "Plans",
+    navHours: "Hours",
+    navReviews: "Reviews",
+    navContact: "Contact",
+    menuOpen: "Menu",
+    menuClose: "Close",
+    loading: "Loading",
+    openNow: "Open now",
+    closedNow: "Closed now",
+    todayLabel: "Today",
+    contactTitle: "Contact",
+    contactEyebrow: "Say hello",
+    servicesLinkLabel: "Services",
+    reviewsPrev: "Previous review",
+    reviewsNext: "Next review",
+    aboutEyebrow: "About",
+    aboutCta: "See plans"
   },
 
   hero: {

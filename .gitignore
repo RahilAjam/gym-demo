@@ -21,3 +21,6 @@ Thumbs.db
 # Temporary verification files
 _verify.html
 _verify_widths.html
+
+# Source archive kept locally, not part of the site
+pulse-fitness-site.zip
