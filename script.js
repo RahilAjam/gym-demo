@@ -219,7 +219,6 @@
     linkOrInert(telUrl(b.phone), "btn btn--ghost", icon("phone") + "<span>" + esc(l.heroSecondary) + "</span>", m.sampleNote) +
     "</div>" +
     '<ul class="hero__chips mono">' + highlights.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" +
-    '<div class="hero__meta mono">' + '<span>' + icon("star") + "<strong>" + esc(l.ratingLabel) + ": " + esc(b.rating) + "</strong> · " + esc(b.reviewCount) + "</span></div>" +
     "</div></div></section>";
 
   /* about (light) */
@@ -244,8 +243,7 @@
 
   /* gallery (dark, warping cards) */
   html += '<section class="section theme-dark" id="gallery" data-theme="dark"><div class="wrap">' +
-    '<div class="sec-head"><h2 class="title split" data-split>' + splitHtml(l.galleryTitle) + "</h2>" +
-    '<p class="sec-sub reveal">' + esc(l.gallerySubtitle) + "</p></div>" +
+    '<div class="sec-head"><h2 class="title split" data-split>' + splitHtml(l.galleryTitle) + "</h2></div>" +
     '<div class="gallery">';
   gallery.forEach(function (g, i) {
     var src = imageSrc(g.image);
@@ -277,7 +275,6 @@
         '<div class="svc-row__price">' + esc(item.price) + "</div></li>";
     });
     html += "</ul>" +
-      '<p class="note">' + esc(l.priceNote) + "</p>" +
       '<div class="svc-cta">' + linkOrInert(waUrl((b.whatsappMessage || "") + " — I would like to know more about " + tab.label),
         "btn btn--ghost btn--small", icon("whatsapp") + "<span>" + esc(l.enquireLabel) + "</span>", m.sampleNote) + "</div></div>";
   });
@@ -296,7 +293,7 @@
       '<div class="coach__role mono">' + esc(t.role) + "</div>" +
       '<p class="coach__focus">' + esc(t.focus) + "</p></article>";
   });
-  html += '</div><p class="note">' + esc(l.trainersNote || "") + "</p></div></section>";
+  html += "</div></div></section>";
 
   /* plans (light) */
   html += '<section class="section theme-light" id="packages" data-theme="light"><div class="wrap">' +
@@ -317,7 +314,7 @@
         "btn " + (featured ? "btn--primary" : "btn--ghost"), icon("whatsapp") + "<span>" + esc(l.packageCta) + "</span>", m.sampleNote) +
       "</article>";
   });
-  html += '</div><p class="note">' + esc(l.packageNote) + "</p></div></section>";
+  html += "</div></div></section>";
 
   /* hours (dark) */
   html += '<section class="section theme-dark" id="timings" data-theme="dark"><div class="wrap">' +
@@ -333,7 +330,7 @@
   });
   html += "</div>" +
     '<aside class="hours__aside reveal"><span class="mono eyebrow-s">' + esc(b.name) + "</span>" +
-    "<p>" + esc(b.intro) + "</p><p class=\"note\">" + esc(l.timingsNote) + "</p></aside></div></div></section>";
+    "<p>" + esc(b.intro) + "</p></aside></div></div></section>";
 
   /* reviews (lime) */
   html += '<section class="reviews theme-lime" id="reviews" data-theme="lime"><div class="wrap">' +
@@ -345,8 +342,7 @@
   html += "</div>" +
     '<div class="pager"><button class="pager__btn" type="button" data-dir="-1" aria-label="' + esc(l.reviewsPrev || "Previous review") + '">' + icon("left") + "</button>" +
     '<span class="pager__count mono" id="pager-count">01 / ' + pad(reviews.length) + "</span>" +
-    '<button class="pager__btn" type="button" data-dir="1" aria-label="' + esc(l.reviewsNext || "Next review") + '">' + icon("right") + "</button></div>" +
-    '<p class="reviews__note">' + esc(l.reviewsSubtitle) + "</p></div></section>";
+    '<button class="pager__btn" type="button" data-dir="1" aria-label="' + esc(l.reviewsNext || "Next review") + '">' + icon("right") + "</button></div></div></section>";
 
   /* contact (dark) */
   html += '<section class="section contact theme-dark" id="contact" data-theme="dark"><div class="wrap">' +
@@ -369,8 +365,7 @@
   html += '<footer class="footer theme-dark" data-theme="dark"><div class="wrap">' +
     '<span class="footer__word" id="footer-word" aria-hidden="true"><span>' + esc(b.name) + "</span></span>" +
     '<div class="footer__row mono"><span class="js-clock-full"></span>' +
-    "<span>" + esc(l.footerNotePrefix) + esc(d.name) + " | " + esc(d.number) + "</span>" +
-    '<span class="footer__sample">' + esc(m.sampleNote || l.sampleNote) + "</span></div></div></footer>";
+    "<span>" + esc(l.footerNotePrefix) + esc(d.name) + " | " + esc(d.number) + "</span></div></div></footer>";
 
   app.innerHTML = html;
 

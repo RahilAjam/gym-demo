@@ -27,7 +27,7 @@ window.SITE_DATA = {
     whatsappMessage: "Hi Pulse Fitness, I would like to book a free trial/visit. Please let me know the timings.",
     address: "12 Demo Street, Indiranagar, Bengaluru 560038",
     locality: "Indiranagar, Bengaluru",
-    rating: "[Add rating]",
+    rating: "[Add rating]",          // kept in data only; not shown until verified
     reviewCount: "[Add review count]",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Indiranagar%2C%20Bengaluru%2C%20India"
   },
@@ -37,6 +37,11 @@ window.SITE_DATA = {
     number: "9641100957"
   },
 
+  /*
+   * Note strings below (priceNote, trainersNote, gallerySubtitle, etc.) stay
+   * in this file as replacement reminders only. They are deliberately not
+   * rendered on the page, so the demo reads like a finished website.
+   */
   labels: {
     pageTitle: "Pulse Fitness — Demo website",
     skipToContent: "Skip to content",
