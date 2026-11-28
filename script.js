@@ -49,6 +49,11 @@
     var allowed = ["a", "b", "c", "d", "e", "f"];
     return allowed.indexOf(String(value || "")) > -1 ? value : "a";
   }
+
+  function imageSrc(value) {
+    var src = String(value || "").trim();
+    return /^images\/[\w.-]+\.(webp|jpe?g|png|svg)$/.test(src) ? src : "";
+  }
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
 
@@ -243,7 +248,10 @@
     '<p class="sec-sub reveal">' + esc(l.gallerySubtitle) + "</p></div>" +
     '<div class="gallery">';
   gallery.forEach(function (g, i) {
-    html += '<figure class="warp reveal"><div class="warp__inner tone-' + tone(g.tone) + '" data-warp>' +
+    var src = imageSrc(g.image);
+    html += '<figure class="warp reveal"><div class="warp__inner tone-' + tone(g.tone) +
+      (src ? " has-photo" : "") + '" data-warp>' +
+      (src ? '<img src="' + esc(src) + '" alt="' + esc(g.label) + '" loading="lazy" decoding="async">' : "") +
       '<span class="warp__big" aria-hidden="true">' + esc(g.tag) + "</span></div>" +
       '<figcaption class="warp__cap mono"><strong>' + esc(g.label) + "</strong><span>" + pad(i + 1) + "</span></figcaption></figure>";
   });
@@ -280,12 +288,15 @@
     '<div class="sec-head"><h2 class="title split" data-split>' + splitHtml(l.trainersTitle) + "</h2>" +
     '<p class="sec-sub reveal">' + esc(l.trainersSubtitle) + "</p></div><div>";
   trainers.forEach(function (t, i) {
-    html += '<article class="coach reveal"><div class="coach__avatar tone-' + tone(t.tone) + '">' + icon("person") + "</div>" +
+    var src = imageSrc(t.image);
+    html += '<article class="coach reveal"><div class="coach__avatar tone-' + tone(t.tone) + '">' +
+      (src ? '<img src="' + esc(src) + '" alt="' + esc(t.name) + '" loading="lazy" decoding="async">' : icon("person")) +
+      "</div>" +
       "<h3>" + esc(t.name) + "</h3>" +
       '<div class="coach__role mono">' + esc(t.role) + "</div>" +
       '<p class="coach__focus">' + esc(t.focus) + "</p></article>";
   });
-  html += "</div></div></section>";
+  html += '</div><p class="note">' + esc(l.trainersNote || "") + "</p></div></section>";
 
   /* plans (light) */
   html += '<section class="section theme-light" id="packages" data-theme="light"><div class="wrap">' +

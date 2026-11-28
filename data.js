@@ -2,9 +2,11 @@
  * DEMO DATA — fictional sample content for a gym website.
  * Replace every detail with the real gym's verified information before launch.
  *
- * Clearly marked placeholders ([Add ...]) are intentional: reviews, prices,
- * trainer names and ratings must never be invented. Fill them in only with
- * information the client has supplied and verified.
+ * Clearly marked placeholders ([Add ...]) are intentional: reviews, prices
+ * and ratings must never be invented. The trainer names and short bios below
+ * are fictional samples supplied for this demo and are marked as such on the
+ * page. Replace them with verified profiles before launch. Photos are
+ * copyright-free Unsplash stock, documented in images/README.md.
  *
  * The phone and WhatsApp numbers below point to the demo owner's number so the
  * buttons work during an in-person pitch. Change them for each real client.
@@ -12,7 +14,8 @@
 window.SITE_DATA = {
   meta: {
     isFictionalSample: true,
-    sampleNote: "Fictional sample gym — replace every detail with the real gym's verified information."
+    sampleNote: "Fictional sample gym — replace every detail with the real gym's verified information.",
+    imageNote: "Stock photos from Unsplash, used for layout only — replace with verified gym photos."
   },
 
   business: {
@@ -53,9 +56,10 @@ window.SITE_DATA = {
 
     trainersTitle: "Meet the coaches",
     trainersSubtitle: "The people who will plan your sessions and keep you moving.",
+    trainersNote: "[Fictional trainer names and bios — replace with the real team's verified details]",
 
     galleryTitle: "Inside the gym",
-    gallerySubtitle: "[Add real gym photos — these tiles are placeholders]",
+    gallerySubtitle: "[Stock photos for demo — replace with verified gym photos]",
 
     packagesTitle: "Pick your plan",
     packagesSubtitle: "Start light or go all in. Every plan is built around your week.",
@@ -138,35 +142,39 @@ window.SITE_DATA = {
     }
   ],
 
-  /* Names and bios are placeholders until the gym supplies real profiles. */
+  /* Fictional sample names and roles — clearly marked as such on the page. */
   trainers: [
     {
-      name: "[Add trainer name]",
-      role: "[Add role, e.g. Strength coach]",
-      focus: "[Add one line about their experience]",
+      name: "Arjun Mehta",
+      role: "Strength coach",
+      focus: "Plans lifting sessions and checks your form.",
+      image: "images/trainer-1.webp",
       tone: "a"
     },
     {
-      name: "[Add trainer name]",
-      role: "[Add role, e.g. Conditioning coach]",
-      focus: "[Add one line about their experience]",
+      name: "Neha Rao",
+      role: "Conditioning coach",
+      focus: "Keeps group sessions steady and focused.",
+      image: "images/trainer-2.webp",
       tone: "b"
     },
     {
-      name: "[Add trainer name]",
-      role: "[Add role, e.g. Yoga & mobility]",
-      focus: "[Add one line about their experience]",
+      name: "Vikram Shetty",
+      role: "Yoga & mobility",
+      focus: "Leads stretching and mobility work.",
+      image: "images/trainer-3.webp",
       tone: "c"
     }
   ],
 
+  /* Stock photos documented in images/README.md — not real gym photos. */
   gallery: [
-    { tag: "Before", label: "[Add photo caption]", tone: "a" },
-    { tag: "After", label: "[Add photo caption]", tone: "b" },
-    { tag: "Inside", label: "[Add photo caption]", tone: "c" },
-    { tag: "Inside", label: "[Add photo caption]", tone: "d" },
-    { tag: "Training", label: "[Add photo caption]", tone: "e" },
-    { tag: "Training", label: "[Add photo caption]", tone: "f" }
+    { tag: "Weights", label: "Weights floor", image: "images/gallery-1.webp", tone: "a" },
+    { tag: "Training", label: "Training session", image: "images/gallery-2.webp", tone: "b" },
+    { tag: "Inside", label: "Free weights", image: "images/gallery-3.webp", tone: "c" },
+    { tag: "Inside", label: "Gym floor", image: "images/gallery-4.webp", tone: "d" },
+    { tag: "Studio", label: "Studio corner", image: "images/gallery-5.webp", tone: "e" },
+    { tag: "Coaching", label: "Coached session", image: "images/gallery-6.webp", tone: "f" }
   ],
 
   /* One card is highlighted with featured: true. */

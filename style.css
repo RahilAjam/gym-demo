@@ -334,6 +334,21 @@ body.is-ready .wm-line > span { transform: none; }
   position: absolute; inset: 0;
   background: repeating-linear-gradient(135deg, rgba(17, 21, 6, 0.08) 0 2px, transparent 2px 20px);
 }
+.warp__inner img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.warp__inner.has-photo::before {
+  content: "";
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(transparent 45%, rgba(4, 6, 3, 0.62));
+}
+.warp__inner.has-photo .warp__big {
+  z-index: 2;
+  color: #fff;
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.5);
+}
 .warp__big {
   position: absolute; left: 6%; bottom: -0.06em; z-index: 1;
   max-width: 92%;
@@ -379,8 +394,9 @@ body.is-ready .wm-line > span { transform: none; }
 }
 .coach { display: grid; grid-template-columns: auto 1fr; gap: 6px 20px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
 .coach:first-child { border-top: 1px solid var(--line); }
-.coach__avatar { grid-row: span 2; display: grid; place-items: center; width: 68px; height: 68px; border-radius: 14px; color: var(--accent-ink); }
+.coach__avatar { grid-row: span 2; display: grid; place-items: center; width: 68px; height: 68px; border-radius: 14px; overflow: hidden; color: var(--accent-ink); }
 .coach__avatar svg { width: 36px; height: 36px; }
+.coach__avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 .coach h3 { font-size: clamp(1.3rem, 4.8vw, 1.9rem); font-weight: 400; letter-spacing: -0.03em; line-height: 1.1; overflow-wrap: anywhere; align-self: end; }
 .coach__role { color: var(--accent); align-self: start; overflow-wrap: anywhere; }
 .coach__focus { grid-column: 1 / -1; margin-top: 10px; color: var(--muted); font-size: 15px; overflow-wrap: anywhere; }
